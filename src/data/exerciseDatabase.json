@@ -1,0 +1,390 @@
+{
+  "exercises": [
+    {
+      "id": "remada-na-maquina-polia-baixa",
+      "name": "Remada na máquina (polia baixa)",
+      "tip": "Costas médias — postura ereta, puxe o cotovelo pra trás",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/6fIh5HJ1gDg"
+    },
+    {
+      "id": "puxada-na-polia-pegada-neutra",
+      "name": "Puxada na polia (pegada neutra)",
+      "tip": "Pegada neutra protege o ombro de Liv — puxe até o queixo, escápulas abaixam",
+      "sets": "3x",
+      "reps": "10-12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/Ro45Ju8eBak"
+    },
+    {
+      "id": "remada-com-halteres-apoiado-no-banco",
+      "name": "Remada com halteres apoiado no banco",
+      "tip": "Apoiado no banco — protege a lombar de Daniel, cotovelo sobe até o teto",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://youtube.com/shorts/hfY9VAd6koc"
+    },
+    {
+      "id": "rosca-direta-com-halteres",
+      "name": "Rosca direta com halteres",
+      "tip": "Bíceps — sem balanço do tronco, cotovelo fixo ao lado do corpo",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/KX1mEovB8C8"
+    },
+    {
+      "id": "rosca-martelo",
+      "name": "Rosca martelo",
+      "tip": "Daniel: braquial + bíceps — polegar aponta pro teto, sem balançar",
+      "sets": "2x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://youtube.com/shorts/RejYUX31uVo"
+    },
+    {
+      "id": "extensao-lombar-na-maquina",
+      "name": "Extensão lombar na máquina",
+      "tip": "Daniel: fortalece lombar — crucial para proteger coluna e aliviar tensão no joelho",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://youtube.com/shorts/5RlGMbwH2S4"
+    },
+    {
+      "id": "rosca-concentrada-com-halter",
+      "name": "Rosca concentrada com halter",
+      "tip": "Liv: máximo recrutamento do bíceps — cotovelo apoiado no joelho, sem compensar",
+      "sets": "2x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/AGX6eWXoL9E"
+    },
+    {
+      "id": "supino-na-maquina-chest-press",
+      "name": "Supino na máquina (chest press)",
+      "tip": "Cotovelos alinhados — Liv: pare se sentir dor no ombro, reduza a amplitude",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/YnXHFwCkAXI"
+    },
+    {
+      "id": "crucifixo-na-polia-cabos",
+      "name": "Crucifixo na polia (cabos)",
+      "tip": "Tensão constante no peito — menos estresse no ombro que com halteres",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/9BEQWr0u-ac"
+    },
+    {
+      "id": "triceps-na-polia-corda",
+      "name": "Tríceps na polia (corda)",
+      "tip": "Cotovelos fixos ao lado do tronco — separe a corda no final do movimento",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/Lv1uMTWQ0Ww"
+    },
+    {
+      "id": "triceps-testa-com-corda",
+      "name": "Tríceps testa com corda",
+      "tip": "Skull crusher leve — carga controlada, cotovelos apontando pro teto",
+      "sets": "2x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://youtube.com/shorts/cIqScmVpqnc"
+    },
+    {
+      "id": "dumbbell-press-com-halteres",
+      "name": "Dumbbell Press com halteres",
+      "tip": "Daniel: progressão gradual — core ativado, desça até quase tocar o chão",
+      "sets": "3x",
+      "reps": "8-12 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/6InDGK_TtEo"
+    },
+    {
+      "id": "remada-na-polia-costas-postura",
+      "name": "Remada na polia (costas + postura)",
+      "tip": "Liv: antagonista do peito — essencial para postura, puxe as escápulas",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/2XDoBKrgpac"
+    },
+    {
+      "id": "leg-press-45",
+      "name": "Leg press 45°",
+      "tip": "Daniel: pés no centro-alto, amplitude até 90° (protege joelho). Liv: pés na largura dos ombros, amplitude total.",
+      "sets": "4x",
+      "reps": "12-15 reps",
+      "rest": "90s",
+      "who": "shared",
+      "videoUrl": "https://youtube.com/shorts/eFsxXFs2Ziw"
+    },
+    {
+      "id": "mesa-flexora",
+      "name": "Mesa flexora",
+      "tip": "Posterior de coxa — controle a descida, não solte o peso",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/GZMH6WddxAg"
+    },
+    {
+      "id": "abducao-de-quadril-na-maquina",
+      "name": "Abdução de quadril na máquina",
+      "tip": "Glúteo médio — essencial pra postura e estabilidade do joelho de Daniel",
+      "sets": "3x",
+      "rest": "60s",
+      "who": "shared",
+      "repsByParticipant": {
+        "daniel": "15 reps",
+        "liv": "20 reps"
+      },
+      "videoUrl": "https://www.youtube.com/shorts/AmKyDqbuGzk"
+    },
+    {
+      "id": "hip-thrust-elevacao-de-quadril",
+      "name": "Hip thrust (elevação de quadril)",
+      "tip": "Glúteo — contraia forte no topo com pausa de 1 segundo. Daniel: comece com peso corporal.",
+      "sets": "4x",
+      "rest": "45s",
+      "who": "shared",
+      "repsByParticipant": {
+        "daniel": "15 reps (peso corporal)",
+        "liv": "12-15 reps (com carga)"
+      },
+      "videoUrl": "https://www.youtube.com/shorts/XZ52CZnPKq4"
+    },
+    {
+      "id": "stiff-com-halteres-rdl",
+      "name": "Stiff com halteres (RDL)",
+      "tip": "Daniel: joelhos levemente flexionados — treina posterior de coxa sem impacto no joelho",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/ZTVC_Vj2vhc"
+    },
+    {
+      "id": "cadeira-extensora-amplitude-parcial",
+      "name": "Cadeira extensora (amplitude parcial)",
+      "tip": "Daniel: apenas 0–60° de extensão para proteger a patela — sem dor, nunca trave",
+      "sets": "2x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/3_bdDqtRtcQ"
+    },
+    {
+      "id": "panturrilha-em-pe",
+      "name": "Panturrilha em pé",
+      "tip": "Liv: segure no topo 1 segundo, calcanhar abaixo da plataforma para amplitude total",
+      "sets": "3x",
+      "reps": "15-20 reps",
+      "rest": "45s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/tZn54oiyEsI"
+    },
+    {
+      "id": "gluteo-4-apoios-na-polia-kickback",
+      "name": "Glúteo 4 apoios na polia (kickback)",
+      "tip": "Liv: extensão total do quadril — cada lado, movimento lento e controlado",
+      "sets": "3x",
+      "reps": "12-15 cada",
+      "rest": "45s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/ToE6yT5pHZ0"
+    },
+    {
+      "id": "crucifixo-inverso",
+      "name": "Crucifixo Inverso",
+      "tip": "Essencial para os dois — combate postura encurvada e protege ativamente o ombro de Liv",
+      "sets": "3x",
+      "reps": "15 reps",
+      "rest": "45s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/NCz6dsvp-_0"
+    },
+    {
+      "id": "elevacao-lateral-com-halteres",
+      "name": "Elevação lateral com halteres",
+      "tip": "Deltóide médio — peso muito leve. Liv: amplitude máxima até 90°, pare se doer",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "45s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/nhQ4mdk0TmM"
+    },
+    {
+      "id": "prancha-plank",
+      "name": "Prancha (plank)",
+      "tip": "Core — respire, não prenda o ar. Comece com 20s e aumente a cada semana",
+      "sets": "3x",
+      "reps": "20-40s",
+      "rest": "45s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/Zex85qTPc4s"
+    },
+    {
+      "id": "bird-dog-no-colchonete",
+      "name": "Bird-dog no colchonete",
+      "tip": "Lombar + estabilizadores — braço e perna opostos, movimento lento, sem torcer o quadril",
+      "sets": "3x",
+      "reps": "10 cada lado",
+      "rest": "45s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/YO9bbyrgJkI"
+    },
+    {
+      "id": "desenvolvimento-de-ombros-maquina",
+      "name": "Desenvolvimento de ombros (máquina)",
+      "tip": "Daniel: press acima da cabeça — evitado por Liv (dor no ombro), foco em deltóide",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/77ljuWD-Ggg"
+    },
+    {
+      "id": "abdominal-infra-elevacao-de-joelhos",
+      "name": "Abdominal infra (elevação de joelhos)",
+      "tip": "Daniel: na barra ou banco — sem puxar o pescoço, controle a descida",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "45s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/i-mgBt-HllU"
+    },
+    {
+      "id": "elevacao-frontal-com-halter-parcial",
+      "name": "Elevação frontal com halter (parcial)",
+      "tip": "Liv: apenas até 70° de elevação — sem dor no ombro, fortalece sem agredir a articulação",
+      "sets": "2x",
+      "reps": "12 reps",
+      "rest": "45s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/kC5plIb7wvo"
+    },
+    {
+      "id": "prancha-lateral",
+      "name": "Prancha lateral",
+      "tip": "Liv: oblíquos — cotovelo embaixo do ombro, quadril elevado. Cada lado.",
+      "sets": "3x",
+      "reps": "15-30s cada",
+      "rest": "45s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/pWGhRO5grqs"
+    },
+    {
+      "id": "crunch-abdominal",
+      "name": "Crunch abdominal",
+      "tip": "Liv: sem puxar o pescoço — expirar ao subir, amplitude consciente",
+      "sets": "3x",
+      "reps": "15-20 reps",
+      "rest": "45s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/P5ySsdvCMyE"
+    },
+    {
+      "id": "puxada-na-polia-pegada-neutra-2",
+      "name": "Puxada na polia (pegada neutra)",
+      "tip": "Costas — pegada neutra protege ombro de Liv, puxe escápulas antes de dobrar os cotovelos",
+      "sets": "3x",
+      "reps": "10-12 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/ySLFHxmJ_Sc"
+    },
+    {
+      "id": "hip-thrust-com-carga",
+      "name": "Hip thrust com carga",
+      "tip": "Glúteos — pausa no topo, quadril alinhado. Progressão gradual de carga para os dois",
+      "sets": "4x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/XZ52CZnPKq4"
+    },
+    {
+      "id": "crucifixo-inverso-2",
+      "name": "Crucifixo Inverso",
+      "tip": "Postura e saúde do ombro — encerre sempre com este nos dias de força",
+      "sets": "3x",
+      "reps": "15 reps",
+      "rest": "45s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/NCz6dsvp-_0"
+    },
+    {
+      "id": "agachamento-sumo-com-halter",
+      "name": "Agachamento sumô com halter",
+      "tip": "Pés bem afastados, dedos pra fora — reduz estresse no joelho de Daniel vs agachamento normal",
+      "sets": "3x",
+      "reps": "15 reps",
+      "rest": "60s",
+      "who": "shared",
+      "videoUrl": "https://www.youtube.com/shorts/Cs_NoPDuQKI"
+    },
+    {
+      "id": "remada-curvada-com-halteres",
+      "name": "Remada curvada com halteres",
+      "tip": "Daniel: tronco inclinado ~45°, cotovelos próximos ao corpo — costas fortes, lombar segura",
+      "sets": "3x",
+      "reps": "12 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/B3SIeoRGrdE"
+    },
+    {
+      "id": "pullover-na-polia",
+      "name": "Pullover na polia",
+      "tip": "Daniel: serrátil + lat — braços levemente flexionados, ótimo finalizador",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "daniel",
+      "videoUrl": "https://www.youtube.com/shorts/Y4Mq3y2vzLw"
+    },
+    {
+      "id": "abducao-com-elastico-clamshell",
+      "name": "Abdução com elástico (clamshell)",
+      "tip": "Liv: glúteo médio e mínimo — deitada de lado, controle a velocidade dos dois lados",
+      "sets": "3x",
+      "reps": "20 cada lado",
+      "rest": "30s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/smKR2nkAtj4"
+    },
+    {
+      "id": "cadeira-extensora-amplitude-total",
+      "name": "Cadeira extensora (amplitude total)",
+      "tip": "Liv: amplitude completa para hipertrofia do quadríceps — pausa no topo",
+      "sets": "3x",
+      "reps": "12-15 reps",
+      "rest": "60s",
+      "who": "liv",
+      "videoUrl": "https://www.youtube.com/shorts/PzIfB9MiiX8"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "trainingPlan": {
+    "id": "shared",
+    "label": "Treino em Conjunto",
+    "participants": ["Daniel", "Liv"],
+    "days": [
+      {
+        "name": "Seg",
+        "focus": "Costas + Bíceps",
+        "exercises": [
+          "remada-na-maquina-polia-baixa",
+          "puxada-na-polia-pegada-neutra",
+          "remada-com-halteres-apoiado-no-banco",
+          "rosca-direta-com-halteres",
+          "rosca-martelo",
+          "extensao-lombar-na-maquina",
+          "rosca-concentrada-com-halter"
+        ],
+        "cardio": {
+          "icon": "🚴",
+          "title": "Cardio pós-treino",
+          "body": "Daniel: 20 min bicicleta ergométrica (baixo impacto, poupa os joelhos). Liv: 10 min esteira inclinação 8%."
+        }
+      },
+      {
+        "name": "Ter",
+        "focus": "Peito + Tríceps",
+        "exercises": [
+          "supino-na-maquina-chest-press",
+          "crucifixo-na-polia-cabos",
+          "triceps-na-polia-corda",
+          "triceps-testa-com-corda",
+          "dumbbell-press-com-halteres",
+          "remada-na-polia-costas-postura"
+        ],
+        "cardio": {
+          "icon": "🚶",
+          "title": "Cardio — esteira inclinada",
+          "body": "15 min · inclinação 5-8% · velocidade 5-6 km/h. Daniel: prefira bicicleta se o joelho incomodar."
+        }
+      },
+      {
+        "name": "Qua",
+        "focus": "Pernas + Glúteos",
+        "exercises": [
+          "leg-press-45",
+          "mesa-flexora",
+          "abducao-de-quadril-na-maquina",
+          "hip-thrust-elevacao-de-quadril",
+          "stiff-com-halteres-rdl",
+          "cadeira-extensora-amplitude-parcial",
+          "panturrilha-em-pe",
+          "gluteo-4-apoios-na-polia-kickback"
+        ]
+      },
+      {
+        "name": "Qui",
+        "focus": "Ombros + Core",
+        "exercises": [
+          "crucifixo-inverso",
+          "elevacao-lateral-com-halteres",
+          "prancha-plank",
+          "bird-dog-no-colchonete",
+          "desenvolvimento-de-ombros-maquina",
+          "abdominal-infra-elevacao-de-joelhos",
+          "elevacao-frontal-com-halter-parcial",
+          "prancha-lateral",
+          "crunch-abdominal"
+        ]
+      },
+      {
+        "name": "Sex",
+        "focus": "Full Body + Cardio",
+        "exercises": [
+          "puxada-na-polia-pegada-neutra-2",
+          "hip-thrust-com-carga",
+          "crucifixo-inverso-2",
+          "agachamento-sumo-com-halter",
+          "remada-curvada-com-halteres",
+          "pullover-na-polia",
+          "abducao-com-elastico-clamshell",
+          "cadeira-extensora-amplitude-total"
+        ],
+        "cardio": {
+          "icon": "🔥",
+          "title": "25-30 min de cardio",
+          "body": "Daniel: bicicleta ergométrica (baixo impacto, queima gordura). Liv: esteira inclinada ou elíptico. Ritmo moderado — consegue falar mas tá suando."
+        }
+      }
+    ]
+  }
+}
